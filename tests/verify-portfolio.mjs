@@ -28,7 +28,7 @@ test("public WebP image library and 12 preloader stickers are staged with zero l
     "project-vigilai.webp",
     "project-amicus-ai.webp",
     "project-nexa.webp",
-    "project-bitchord.webp",
+    "project-brok-bot.webp",
   ];
   for (const f of libFiles) {
     const p = path.join(ROOT, "public", "assets", "library", f);
@@ -132,11 +132,11 @@ test("Portfolio data and external identity links match user profiles without em-
     "https://github.com/Shubh3155/AWS-DTU",
     "https://nexa-drdo.duckdns.org/",
     "https://github.com/sam-eer12/sih2026",
-    "https://github.com/kushagrasinghx/BitChord/pull/1414",
-    "https://github.com/sam-eer12/BitChord",
+    "https://brokbot.vercel.app/",
+    "https://github.com/sam-eer12/brok-bot",
     "AeroRoute",
     "NEXA",
-    "BitChord",
+    "Brok Bot",
     "VigilAI",
     "Amicus AI",
     "NSUT",
@@ -245,7 +245,7 @@ test("Next.js SSR HTML output includes preloader, portfolio markup, Three.js her
   assert.match(sitemapXml, /<image:loc>https:\/\/sameerg\.vercel\.app\/og-thumbnail\.jpg<\/image:loc>/);
   assert.match(sitemapXml, /Sameer_Gupta_Resume\.pdf/);
 
-  const projectSlugs = ["chadgpt", "aeroroute", "vigilai", "amicus-ai", "nexa", "bitchord"];
+  const projectSlugs = ["chadgpt", "aeroroute", "vigilai", "amicus-ai", "nexa", "brok-bot"];
   for (let i = 0; i < projectSlugs.length; i++) {
     const slug = projectSlugs[i];
     assert.ok(html.includes(`/projects/${slug}`), `Homepage SSR HTML must link to /projects/${slug}`);
@@ -285,7 +285,7 @@ test("Each project description lives in src/descriptions/*.md with Mermaid diagr
   const projectsSrc = fs.readFileSync(path.join(ROOT, "src", "data", "projects.ts"), "utf8");
   assert.ok(!projectsSrc.includes("```mermaid"), "projects.ts must import .md files instead of embedding inline markdown");
 
-  const projectSlugs = ["chadgpt", "aeroroute", "vigilai", "amicus-ai", "nexa", "bitchord"];
+  const projectSlugs = ["chadgpt", "aeroroute", "vigilai", "amicus-ai", "nexa", "brok-bot"];
   for (const slug of projectSlugs) {
     assert.ok(
       projectsSrc.includes(`from "../descriptions/${slug}.md"`),

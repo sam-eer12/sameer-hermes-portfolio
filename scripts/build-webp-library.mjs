@@ -289,7 +289,7 @@ async function main() {
     { file: "sticker-07.webp", tag: "07 // COMPUTER VISION", title: "VIGILAI", subtitle: "94% ANOMALY ACCURACY · YOLOV11", accent: "#0000f2" },
     { file: "sticker-08.webp", tag: "08 // LEGAL AI", title: "AMICUS AI", subtitle: "NEXT.JS + GEMINI + MONGODB", accent: "#19192f" },
     { file: "sticker-09.webp", tag: "09 // SIH 2026 DRDO", title: "NEXA LIDAR", subtitle: "2.5D DYNAMIC PERCEPTION SYSTEM", accent: "#0000f2" },
-    { file: "sticker-10.webp", tag: "10 // OPEN SOURCE", title: "BITCHORD PR #1414", subtitle: "APPLE MUSIC · PROVIDER ROUTING", accent: "#0000c2" },
+    { file: "sticker-10.webp", tag: "10 // MACOS AGENT", title: "BROK BOT", subtitle: "SWIFT 6.0 · MULTI-AGENT SWARM", accent: "#0000c2" },
   ];
 
   for (let i = 0; i < projectCards.length; i++) {

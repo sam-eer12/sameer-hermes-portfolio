@@ -9,7 +9,7 @@ const NOUS_CDN =
 const SITE_URL = "https://sameerg.vercel.app";
 const SITE_TITLE = "Sameer Gupta | AI, Computer Vision & Fullstack Engineer";
 const SITE_DESCRIPTION =
-  "Portfolio of Sameer Gupta (NSUT Delhi). Creator of the ChadGPT 250M language model, NEXA DRDO 2.5D LiDAR perception (SIH 2026), AeroRoute, VigilAI, and BitChord.";
+  "Portfolio of Sameer Gupta (NSUT Delhi). Creator of the ChadGPT 250M language model, NEXA DRDO 2.5D LiDAR perception (SIH 2026), AeroRoute, VigilAI, and Brok Bot.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "AeroRoute",
     "VigilAI surveillance YOLOv11",
     "Amicus AI",
-    "BitChord contributor",
+    "Brok Bot macOS AI agent",
     "GirlScript Summer of Code Sameer Gupta",
     "Google Gemini Student Ambassador NSUT",
     "AI engineer India",

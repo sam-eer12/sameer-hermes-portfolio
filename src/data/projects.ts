@@ -1,6 +1,6 @@
 import aerorouteMd from "../descriptions/aeroroute.md";
 import amicusAiMd from "../descriptions/amicus-ai.md";
-import bitchordMd from "../descriptions/bitchord.md";
+import brokBotMd from "../descriptions/brok-bot.md";
 import chadgptMd from "../descriptions/chadgpt.md";
 import nexaMd from "../descriptions/nexa.md";
 import vigilaiMd from "../descriptions/vigilai.md";
@@ -19,7 +19,7 @@ export interface ProjectLink {
 }
 
 export interface ProjectData {
-  slug: "chadgpt" | "aeroroute" | "vigilai" | "amicus-ai" | "nexa" | "bitchord";
+  slug: "chadgpt" | "aeroroute" | "vigilai" | "amicus-ai" | "nexa" | "brok-bot";
   order: string;
   indexLabel: string;
   title: string;
@@ -323,59 +323,59 @@ export const PROJECTS: ProjectData[] = [
     markdown: nexaMd,
   },
   {
-    slug: "bitchord",
+    slug: "brok-bot",
     order: "06",
-    indexLabel: "Open Source",
-    title: "BitChord",
-    subtitle: "Apple MusicKit Integration, Multi-Provider Playback Routing & Automix Headroom Fix",
+    indexLabel: "macOS AI Agent",
+    title: "Brok Bot",
+    subtitle: "Open-Source Native Swift 6.0 Personal AI Agent & Multi-Agent Workspace for macOS",
     description:
-      "Kotlin YouTube Music client contribution implementing Apple Music integration (#1222), multi-provider routing architecture, and automix headroom fixes for crisp playback.",
-    href: "https://github.com/kushagrasinghx/BitChord/pull/1414",
-    primaryLabel: "Contribution PR #1414",
-    secondaryHref: "https://github.com/sam-eer12/BitChord",
-    secondaryLabel: "Fork Repo",
+      "Pure-Swift macOS 14+ AI agent and multi-agent workspace with Swarm Boards, BYOK & local llama.cpp routing, curated SQLite memory, Keychain Trust & Vault gate, WebKit browser automation, and sandboxed computer use.",
+    href: "https://brokbot.vercel.app/",
+    primaryLabel: "Live Site",
+    secondaryHref: "https://github.com/sam-eer12/brok-bot",
+    secondaryLabel: "GitHub Repo",
     artClass: "landing-feature-art--feature-sandbox",
     image: "/assets/library/feature-6.webp",
-    thumbnail: "/assets/library/project-bitchord.webp",
+    thumbnail: "/assets/library/project-brok-bot.webp",
     tags: [
-      "Kotlin Multiplatform",
-      "Go Backend (ES256 JWT)",
-      "MusicKit Android SDK",
-      "Provider Routing",
-      "ISRC Matching + LRU",
-      "Open Source PR #1414",
+      "Swift 6.0 + AppKit/SwiftUI",
+      "Multi-Agent Swarm",
+      "BYOK + llama.cpp",
+      "Keychain Trust & Vault",
+      "WebKit Browser MCP",
+      "Virtualization.framework",
     ],
-    status: "8-Commit Feature PR (#1414 for Issue #1222)",
-    timeline: "2025 - 2026 · GSSoC & Open Source",
-    role: "Open Source Systems Contributor",
-    cliCommand: "git clone https://github.com/sam-eer12/BitChord.git && ./gradlew :shared:jvmTest",
+    status: "Open Source v1.0.1 (macOS 14+ Apple Silicon & Intel)",
+    timeline: "2026 · Native macOS Open-Source Build",
+    role: "Creator & Systems Architect",
+    cliCommand: "git clone https://github.com/sam-eer12/brok-bot.git && ./scripts/build.sh",
     metrics: [
-      { label: "Scope", value: "8 Commits", detail: "Backend Go + Shared KMP + Android App" },
-      { label: "Token Signing", value: "ES256", detail: "Go Server P-256 Minting (30/min IP)" },
-      { label: "Catalog Match", value: "ISRC+LRU", detail: "Storefront-Scoped Persistent Cache" },
-      { label: "Audio Engine", value: "Headroom", detail: "Automix Clipping Prevention Fix" },
+      { label: "Runtime", value: "Swift 6.0", detail: "Zero Electron · Zero Telemetry" },
+      { label: "Providers", value: "40+ BYOK", detail: "OpenAI, Anthropic, llama.cpp & ACP" },
+      { label: "Packages", value: "13 Targets", detail: "BrokCore, BrokEngines & Formal" },
+      { label: "Sandboxes", value: "4 Modes", detail: "Linux VM, macOS Guest, Docker, Host" },
     ],
     links: [
       {
-        label: "View PR #1414",
-        href: "https://github.com/kushagrasinghx/BitChord/pull/1414",
+        label: "Open Live Site",
+        href: "https://brokbot.vercel.app/",
         external: true,
         variant: "primary",
       },
       {
-        label: "Fork Repository",
-        href: "https://github.com/sam-eer12/BitChord",
+        label: "GitHub Repository",
+        href: "https://github.com/sam-eer12/brok-bot",
         external: true,
         variant: "secondary",
       },
       {
-        label: "Tracked Issue #1222",
-        href: "https://github.com/kushagrasinghx/BitChord/issues/1222",
+        label: "Product Spec (PRD)",
+        href: "https://github.com/sam-eer12/brok-bot/blob/main/docs/PRD.md",
         external: true,
         variant: "outline",
       },
     ],
-    markdown: bitchordMd,
+    markdown: brokBotMd,
   },
 ];
 

@@ -453,7 +453,7 @@ const EXPERIENCE_ITEMS: AccordionItemData[] = [
     id: "exp",
     question: "GirlScript Summer of Code '25 & Google Gemini Ambassador",
     answer:
-      "Served as an Open Source Contributor during GirlScript Summer of Code (July - Sept 2025), authored open-source PRs including BitChord Apple Music integration (#1414) and SIH2026 DRDO NEXA 2.5D LiDAR mapping, and led campus AI workshops as a Google Gemini Student Ambassador (Aug - Dec 2025).",
+      "Served as an Open Source Contributor during GirlScript Summer of Code (July - Sept 2025), built open-source systems including Brok Bot (native Swift macOS AI agent workspace) and SIH2026 DRDO NEXA 2.5D LiDAR mapping, and led campus AI workshops as a Google Gemini Student Ambassador (Aug - Dec 2025).",
   },
   {
     id: "chadgpt",
@@ -934,7 +934,7 @@ const FOOTER_COLUMNS: FooterNavColumn[] = [
     items: [
       { label: "AeroRoute", href: "https://aeroroute.d1qrrcsa5p4lz3.amplifyapp.com/", external: true },
       { label: "NEXA (SIH2026)", href: "https://nexa-drdo.duckdns.org/", external: true },
-      { label: "BitChord PR #1414", href: "https://github.com/kushagrasinghx/BitChord/pull/1414", external: true },
+      { label: "Brok Bot", href: "https://brokbot.vercel.app/", external: true },
       { label: "VigilAI", href: "https://github.com/sam-eer12/VigilAI-survillance-project", external: true },
       { label: "Amicus AI", href: "https://amicusai.vercel.app/", external: true },
       { label: "Via Terminal", href: "#install" },
@@ -974,7 +974,7 @@ const FOOTER_COLUMNS: FooterNavColumn[] = [
       { prefix: "Go to ", label: "GitHub", href: "https://github.com/sam-eer12", external: true },
       { prefix: "Go to ", label: "Hugging Face", href: "https://huggingface.co/sam-eer12", external: true },
       { prefix: "Go to ", label: "LinkedIn", href: "https://www.linkedin.com/in/sameer-gupta-768b28312", external: true },
-      { prefix: "Go to ", label: "BitChord Fork", href: "https://github.com/sam-eer12/BitChord", external: true },
+      { prefix: "Go to ", label: "Brok Bot Repo", href: "https://github.com/sam-eer12/brok-bot", external: true },
       { prefix: "Go to ", label: "SIH2026 Repo", href: "https://github.com/sam-eer12/sih2026", external: true },
       { prefix: "Go to ", label: "AWS-DTU Repo", href: "https://github.com/Shubh3155/AWS-DTU", external: true },
     ],

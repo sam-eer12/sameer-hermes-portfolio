@@ -131,9 +131,9 @@ const PRESET_SECTIONS: Record<NavPreset, SubnavSection[]> = {
           description: "94% accuracy YOLOv11 multi-thread detection pipeline",
         },
         {
-          label: "BitChord (PR #1414)",
-          href: "/projects/bitchord",
-          description: "Apple Music integration & provider routing architecture",
+          label: "Brok Bot",
+          href: "/projects/brok-bot",
+          description: "Native Swift 6.0 macOS AI agent & multi-agent Swarm workspace",
         },
       ],
     },
@@ -259,9 +259,9 @@ const PROMO_SLIDES: PromoSlide[] = [
     icon: "https://web-assets.nousresearch.com/marketing/64ae3d30463049bd9e6f380cda9cd9538a0f4edb/assets/hermes-agent/desktop.svg",
   },
   {
-    id: "bitchord",
-    label: "BitChord · Apple Music Routing PR #1414 Docs",
-    href: "/projects/bitchord",
+    id: "brok-bot",
+    label: "Brok Bot · Native macOS AI Agent & Swarm Workspace",
+    href: "/projects/brok-bot",
     icon: "https://web-assets.nousresearch.com/marketing/64ae3d30463049bd9e6f380cda9cd9538a0f4edb/assets/hermes-agent/features.svg",
   },
 ];
